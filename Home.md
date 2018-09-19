@@ -45,6 +45,8 @@ options description:
 5. n :Do not do any DNS or service lookups on any specified addresses,
              hostnames or ports.
 
+![](https://github.com/ReshmaBE/unix-and-shell-programing-16CS33/blob/master/Screenshot%20(22).png) 
+
 
 output description:
 
